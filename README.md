@@ -1,5 +1,7 @@
 # ESP32-S3：DeepSeek 角色彩屏动画
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 为 1.8 英寸 128×160 ST7735 彩屏制作的 MicroPython 循环动画。电脑端从两张源图生成 32 帧、10 FPS 的 `hd_idle.dsv`；板子读取这种自定义压缩帧格式逐帧显示。`hd_idle_preview.mp4` 只供电脑预览，**不能直接交给 ESP32 播放**。
 
 ## 本动画版本的接线
